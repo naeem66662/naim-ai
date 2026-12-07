@@ -7,7 +7,7 @@
   <meta name="description" content="Naeem AI personal assistant">
   <title>Naeem AI</title>
   <link rel="manifest" href="manifest.webmanifest">
-  <link rel="icon" href="icons/icon-192.png">
+  <link rel="icon" href="icon-192.png">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -60,19 +60,16 @@
 
   <dialog id="settingsDialog">
     <form method="dialog" class="dialog-head">
-      <div><h2 id="settingsTitle">الإعدادات</h2><p id="settingsDesc">أدخل مفتاح Gemini API لتفعيل المحادثة الذكية.</p></div>
+      <div><h2 id="settingsTitle">الإعدادات</h2><p id="settingsDesc">مفتاح الذكاء الاصطناعي محفوظ على خادم Railway، وليس في هذا الجهاز.</p></div>
       <button class="close-btn" value="cancel">✕</button>
     </form>
-    <label for="apiKey" id="apiLabel">مفتاح Gemini API</label>
-    <input id="apiKey" type="password" placeholder="AIza..." autocomplete="off">
-    <p class="hint" id="keyHint">يُحفظ المفتاح على هذا الجهاز فقط. لا تشاركه مع أحد.</p>
     <label for="voiceSelect" id="voiceLabel">الصوت</label>
     <select id="voiceSelect"><option value="auto">تلقائي</option></select>
     <div class="settings-actions">
       <button id="saveSettings" class="primary" type="button">حفظ الإعدادات</button>
       <button id="clearData" class="danger" type="button">مسح البيانات المحلية</button>
     </div>
-    <p class="hint" id="privacyHint">لا تضع كلمات مرور أو بيانات مالية أو معلومات حساسة في المحادثة.</p>
+    <p class="hint" id="privacyHint">لا ترسل كلمات مرور أو بيانات مالية أو معلومات حساسة.</p>
   </dialog>
 
   <div id="toast" class="toast" role="status"></div>
