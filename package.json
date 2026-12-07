@@ -2,7 +2,7 @@
   "name": "naeem-ai",
   "version": "1.0.0",
   "private": true,
-  "description": "Naeem AI executive assistant",
+  "type": "commonjs",
   "engines": {
     "node": ">=20"
   },
